@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spinneer</title>
+    <style>
+        .main{
+            /* border:2px solid white ; */
+            padding: 20px;
+            border-radius: 100%;
+            height: 100px;
+            position: relative;
+        
+            width: 100px;
+  animation: ro2 1s  infinite alternate;
+            margin: 100px auto ;
+        }
+        .spinner{
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+       border:2px solid red;
+       position: relative;
+       bottom: 11px;
+  left:-12px;
+
+       color: white;
+            padding: 20px;
+            border-radius: 100%;
+            height: 80px;
+            width: 80px;
+    
+            
+        }
+        body{
+            background-color: black;
+        }
+        @keyframes ro2 {
+   0%{
+     border:2px solid ;
+     
+   } 
+   10%{
+     border-top:2px solid red;
+     transform: rotate(10deg);
+     
+   }         
+   20%{
+     border-top:4px solid purple;
+     transform: rotate(40deg);
+     
+   }    
+   30%{
+     border-top:2px solid rgb(0, 140, 255);
+     transform: rotate(80deg);
+     
+   } 
+   40%{
+     border-top:4px solid rgb(212, 0, 255);
+     transform: rotate(120deg);
+     
+   }             
+   50%{
+     border-top:6px solid rgb(248, 169, 11);
+     transform: rotate(160deg);
+     
+   }                  
+   60%{
+     border-top:4px solid rgb(0, 217, 255);
+     transform: rotate(200deg);
+     
+   }         
+   70%{
+     border-top:2px solid aqua;
+     transform: rotate(240deg);
+     
+   }
+   80%{
+     border-top:4px solid  royalblue;
+     transform: rotate(280deg);
+     
+   }                  
+   90%{
+     border-top:6px solid rgb(0, 255, 204);
+     transform: rotate(320deg);
+     
+   }         
+   100%{    
+    border-top:8px solid rgb(181, 124, 201);
+     transform: rotate(360deg);
+     
+
+   }
+        } 
+        .eye{
+     padding: 10px;
+            border: 2px solid ;
+            width: 12px;
+            height: 5px;
+            border-radius: 100%;
+
+
+        }
+        .ball{
+            width: 10px ;
+            border-radius: 100%;
+height: 10px;
+animation: here 1s infinite alternate;
+background-color: white;
+        }
+        @keyframes here {
+            from{
+                transform: translate(10px);
+            }
+            to{
+                transform: translate(-10px);
+
+            }
+        }
+        .smile{
+            /* width:px; */
+            height: 40px;
+            border: 2px solid white;
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="spinner"><div class="eyef"><div class="eye"><div class="ball"></div></div><div class="eye"><div class="ball"></div></div> </div>
+    <div class="smile"></div></div>
+
+    </div>
+</body>
+</html>
